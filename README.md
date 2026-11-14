@@ -12,16 +12,16 @@ I currently administer the full SaaS and identity stack for a 200+ employee orga
 - Endpoint management and hardening across macOS and Windows fleets
 
 **Pinned below:**
-- [`okta-multi-app-provisioning-patterns`](#) — SSO/provisioning patterns across NetSuite, monday.com, Adobe, Kustomer, and Magnific
-- [`okta-oig-migration`](#) — Moving an org's Okta apps into Identity Governance access requests
-- [`gmail-api-peripheral-tracking`](#) — Gmail API automation for operational data entry
-- [`ai-assisted-it-ops-workflows`](#) — Claude-assisted ticket triage and documentation, with governance guardrails
-- [`onboarding-offboarding-automation`](#) — A webhook-driven API that turns hiring and termination events into coordinated action across Linear, Slack, and Notion
-- [`vercel-access-groups-rbac`](#) — Okta-synced, role-based access model design for Vercel, which serves as a template approach to Claude, Hex, monday.com, Netsuite, , and more in progress. 
+- [`okta-multi-app-provisioning-patterns`](https://github.com/jonsalkin/okta-multi-app-provisioning-patterns) — SSO/provisioning patterns across NetSuite, monday.com, Adobe, Kustomer, and Magnific
+- [`okta-oig-migration`](https://github.com/jonsalkin/okta-oig-migration) — Moving an org's Okta apps into Identity Governance access requests
+- [`gmail-api-peripheral-tracking`](https://github.com/jonsalkin/gmail-api-peripheral-tracking) — Gmail API automation for operational data entry
+- [`ai-assisted-it-ops-workflows`](https://github.com/jonsalkin/ai-assisted-it-ops-workflows) — Claude-assisted ticket triage and documentation, with governance guardrails
+- [`onboarding-offboarding-automation`](https://github.com/jonsalkin/onboarding-offboarding-automation) — A webhook-driven API that turns hiring and termination events into coordinated action across Linear, Slack, and Notion
+- [`vercel-access-groups-rbac`](https://github.com/jonsalkin/vercel-access-groups-rbac) — Okta-synced, role-based access model design for Vercel, which serves as a template approach to Claude, Hex, monday.com, Netsuite, , and more in progress. 
 
 **Not Pinned:**
-- [`platform-sso-jamf-macos`](#) — Platform SSO rollout with Okta Verify on a Jamf-managed fleet
-- [`it-ops-dashboard-jamf-zapier`](#) — Live fleet dashboard built on Jamf Pro + a self-hosted Zapier MCP connection
+- [`platform-sso-jamf-macos`](https://github.com/jonsalkin/platform-sso-jamf-macos) — Platform SSO rollout with Okta Verify on a Jamf-managed fleet
+- [`it-ops-dashboard-jamf-zapier`](https://github.com/jonsalkin/it-ops-dashboard-jamf-zapier) — Live fleet dashboard built on Jamf Pro + a self-hosted Zapier MCP connection
 
 **Connect:**
 LinkedIn: [linkedin.com/in/jonsalkin](https://linkedin.com/in/jonsalkin)
