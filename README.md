@@ -16,6 +16,7 @@ I currently administer the full SaaS and identity stack for a 200+ employee orga
 - [`okta-oig-migration`](#) — Moving an org's Okta apps into Identity Governance access requests
 - [`gmail-api-peripheral-tracking`](#) — Gmail API automation for operational data entry
 - [`ai-assisted-it-ops-workflows`](#) — Claude-assisted ticket triage and documentation, with governance guardrails
+- [`onboarding-offboarding-automation`](#) — A webhook-driven API that turns hiring and termination events into coordinated action across Linear, Slack, and Notion
 - [`vercel-access-groups-rbac`](#) — Okta-synced, role-based access model design for Vercel, which serves as a template approach to Claude, Hex, monday.com, Netsuite, , and more in progress. 
 
 **Not Pinned:**
