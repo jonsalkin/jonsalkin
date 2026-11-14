@@ -1,15 +1,15 @@
 # Hi, I'm Jon Salkin
 
-IT Systems Administrator focused on identity and access management, security automation, and IT operations at scale.
+IT Systems Administrator by title, IT Engineer by trade, focused on identity and access management, security automation, and IT operations at scale.
 
 I currently administer the full SaaS and identity stack for a 200+ employee organization — Okta SSO/SCIM/MFA, Okta Workflows, Okta Identity Governance (OIG), Google Workspace, Jamf Pro, Microsoft Intune, AWS/GCP/Azure, and the automation that ties them together. I'm Okta Certified Professional, Jamf Pro Certified Associate, and CompTIA Security+ certified.
 
 **What I work on:**
 - Identity lifecycle automation (joiner/mover/leaver) with Okta Workflows and REST APIs
 - Access governance and entitlement reviews through Okta Identity Governance
-- Security monitoring and detection with Azure Sentinel, Microsoft Defender, and the Elastic Stack
-- Python and Bash scripting to cut manual work out of IT operations
-- Endpoint management and hardening across macOS and Windows fleets
+- Security monitoring and detection with Crowdsrike, Expel, Mimecast, Azure Sentinel, Microsoft Defender, and the Elastic Stack
+- Python, Node.js, and Bash scripting to cut manual work out of IT operations
+- Endpoint management and hardening across macOS, Windows, and Android fleets
 
 **Pinned below:**
 - [`okta-multi-app-provisioning-patterns`](https://github.com/jonsalkin/okta-multi-app-provisioning-patterns) — SSO/provisioning patterns across NetSuite, monday.com, Adobe, Kustomer, and Magnific
