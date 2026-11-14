@@ -16,10 +16,10 @@ I currently administer the full SaaS and identity stack for a 200+ employee orga
 - [`okta-oig-migration`](#) — Moving an org's Okta apps into Identity Governance access requests
 - [`gmail-api-peripheral-tracking`](#) — Gmail API automation for operational data entry
 - [`ai-assisted-it-ops-workflows`](#) — Claude-assisted ticket triage and documentation, with governance guardrails
-- [`platform-sso-jamf-macos`](#) — Platform SSO rollout with Okta Verify on a Jamf-managed fleet
-- [`vercel-access-groups-rbac`](#) — Okta-synced, role-based access model design for Vercel
+- [`vercel-access-groups-rbac`](#) — Okta-synced, role-based access model design for Vercel, which serves as a template approach to Claude, Hex, monday.com, Netsuite, , and more in progress. 
 
 **Not Pinned:**
+- [`platform-sso-jamf-macos`](#) — Platform SSO rollout with Okta Verify on a Jamf-managed fleet
 - [`it-ops-dashboard-jamf-zapier`](#) — Live fleet dashboard built on Jamf Pro + a self-hosted Zapier MCP connection
 
 **Connect:**
